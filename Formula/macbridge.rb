@@ -16,10 +16,10 @@ class Macbridge < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/Maverick-lab-maintaner/macbridge-bootstrap/releases/download/v#{version}/macbridge-v#{version}-darwin-arm64"
-      sha256 "REPLACE_WITH_ARM64_SHA256"
+      sha256 "c2cfcae1bfe7b61cf012de46d2ae7fb0edfcd3133f72d958f939a9d8000a1543"
     else
       url "https://github.com/Maverick-lab-maintaner/macbridge-bootstrap/releases/download/v#{version}/macbridge-v#{version}-darwin-amd64"
-      sha256 "REPLACE_WITH_AMD64_SHA256"
+      sha256 "128d8903dac315c1bfc1724a0cdc8bf19040e6f0ab8f86d678b64722dfc70183"
     end
   end
 
